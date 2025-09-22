@@ -1,0 +1,122 @@
+{
+  "Carlos Ramirez": {
+    "Matematicas": 18.5,
+    "Historia": 10.0,
+    "Linguistica": 19.0,
+    "Religion": 9.5,
+    "Ciencias": 18.0,
+    "EPT": 20.0
+  },
+  "María López": {
+    "Matematicas": 19.0,
+    "Historia": 18.5,
+    "Linguistica": 8.0,
+    "Religion": 18.0,
+    "Ciencias": 19.0,
+    "EPT": 7.0
+  },
+  "Luis Fernández": {
+    "Matematicas": 15.0,
+    "Historia": 16.0,
+    "Linguistica": 17.0,
+    "Religion": 14.5,
+    "Ciencias": 10.5,
+    "EPT": 15.0
+  },
+  "Ana Torres": {
+    "Matematicas": 20.0,
+    "Historia": 19.0,
+    "Linguistica": 18.5,
+    "Religion": 19.5,
+    "Ciencias": 20.0,
+    "EPT": 19.0
+  },
+  "Jorge Morales": {
+    "Matematicas": 17.0,
+    "Historia": 16.5,
+    "Linguistica": 9.0,
+    "Religion": 17.5,
+    "Ciencias": 16.0,
+    "EPT": 18.0
+  },
+  "Lucía Díaz": {
+    "Matematicas": 18.0,
+    "Historia": 17.5,
+    "Linguistica": 19.0,
+    "Religion": 18.5,
+    "Ciencias": 17.0,
+    "EPT": 18.0
+  },
+  "Miguel Sánchez": {
+    "Matematicas": 16.0,
+    "Historia": 15.5,
+    "Linguistica": 17.0,
+    "Religion": 16.5,
+    "Ciencias": 9.0,
+    "EPT": 16.0
+  },
+  "Sofía Herrera": {
+    "Matematicas": 19.5,
+    "Historia": 18.0,
+    "Linguistica": 20.0,
+    "Religion": 19.0,
+    "Ciencias": 19.5,
+    "EPT": 18.5
+  },
+  "Diego Castro": {
+    "Matematicas": 17.5,
+    "Historia": 16.0,
+    "Linguistica": 8.5,
+    "Religion": 17.0,
+    "Ciencias": 16.5,
+    "EPT": 17.5
+  },
+  "Valentina Rojas": {
+    "Matematicas": 18.5,
+    "Historia": 19.0,
+    "Linguistica": 17.5,
+    "Religion": 18.0,
+    "Ciencias": 18.5,
+    "EPT": 10.0
+  },
+  "Andrés Paredes": {
+    "Matematicas": 16.5,
+    "Historia": 17.0,
+    "Linguistica": 15.5,
+    "Religion": 16.0,
+    "Ciencias": 17.0,
+    "EPT": 16.5
+  },
+  "Isabella Peña": {
+    "Matematicas": 19.0,
+    "Historia": 18.5,
+    "Linguistica": 19.5,
+    "Religion": 18.0,
+    "Ciencias": 19.0,
+    "EPT": 19.5
+  },
+  "Javier Blanco": {
+    "Matematicas": 10.5,
+    "Historia": 16.0,
+    "Linguistica": 15.0,
+    "Religion": 16.5,
+    "Ciencias": 16.0,
+    "EPT": 15.5
+  },
+  "Camila Ortiz": {
+    "Matematicas": 18.0,
+    "Historia": 17.5,
+    "Linguistica": 18.5,
+    "Religion": 18.0,
+    "Ciencias": 17.5,
+    "EPT": 18.0
+  },
+  "Ricardo Vega": {
+    "Matematicas": 17.0,
+    "Historia": 16.5,
+    "Linguistica": 17.5,
+    "Religion": 17.0,
+    "Ciencias": 16.5,
+    "EPT": 17.5
+  }
+}
